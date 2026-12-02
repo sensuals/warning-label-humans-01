@@ -6,8 +6,8 @@
 
 A one-line warning label for the box of a human being,
 written to `/output/entry.txt` by `main.py`. The warning is
-the rehearsal: phone calls practiced out loud, then replaced
-by a text anyway.
+the handshake: your name forgotten in the middle of it, then
+avoided out loud for years.
 
 ## Run it
 

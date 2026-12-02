@@ -1,16 +1,17 @@
 """Write the warning label to entry.txt.
 
 The label is one plain sentence in the voice of a box warning.
-It opens with the warning itself, then names the small private
-rehearsal almost everyone runs before a phone call, and the
-text message that replaces the call anyway.
+It opens with the warning itself, then names the one-second
+failure almost everyone has lived: a name forgotten in the
+middle of the handshake, and the years spent avoiding having
+to say it out loud.
 """
 
 import os
 
 ENTRY = (
-    "Warning: will rehearse phone calls out loud, "
-    "then text instead."
+    "Warning: forgets your name mid-handshake, "
+    "then avoids saying it for years."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_WORDS = 25
