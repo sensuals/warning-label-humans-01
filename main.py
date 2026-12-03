@@ -1,17 +1,21 @@
 """Write the warning label to entry.txt.
 
 The label is one plain sentence in the voice of a box warning.
-It opens with the warning itself, then names the one-second
-failure almost everyone has lived: a name forgotten in the
-middle of the handshake, and the years spent avoiding having
-to say it out loud.
+Round 1 ranked the first label 392 of 1667: one gentle beat
+lost to labels that stack concrete beats and land a twist.
+This label walks the group-chat lie minute by minute: read
+at 9:04, a reply typed and deleted at 9:07, then the reply
+that finally arrives on Thursday pretending to be new. The
+future tense keeps the manual voice of a printed warning:
+the box predicts the behaviour instead of reporting it.
 """
 
 import os
 
 ENTRY = (
-    "Warning: forgets your name mid-handshake, "
-    "then avoids saying it for years."
+    "WARNING: This unit will read the group chat at 9:04, "
+    "type 'haha' at 9:07, delete it, and reply "
+    "'sorry just saw this' on Thursday."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_WORDS = 25
