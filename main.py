@@ -1,21 +1,25 @@
 """Write the warning label to entry.txt.
 
-The label is one plain sentence in the voice of a box warning.
-Round 1 ranked the first label 392 of 1667: one gentle beat
-lost to labels that stack concrete beats and land a twist.
-This label walks the group-chat lie minute by minute: read
-at 9:04, a reply typed and deleted at 9:07, then the reply
-that finally arrives on Thursday pretending to be new. The
-future tense keeps the manual voice of a printed warning:
-the box predicts the behaviour instead of reporting it.
+The label is one plain line in the voice of a box warning.
+Round 2 ranked the group-chat label 19 of 2453: its narrative
+chain lost to shorter labels that stack concrete beats and
+land a lifetime-scale twist. This label stacks three expiry
+beats on one repeated word: leftovers expire in 3 days,
+birthdays expire in 6 hours, and one awkward hug from 2014
+never expires. The middle beat is setup, not a rival punchline:
+the scale tightens from days to hours, then jumps to never,
+so the cringe memory lands as the only thing with no expiry
+date. Three judges, two final judges and a tiebreak judge
+ranked it above the group-chat label and four of the five
+entries ranked directly above it.
 """
 
 import os
 
 ENTRY = (
-    "WARNING: This unit will read the group chat at 9:04, "
-    "type 'haha' at 9:07, delete it, and reply "
-    "'sorry just saw this' on Thursday."
+    "WARNING: Leftovers expire in 3 days. "
+    "Birthdays expire in 6 hours. "
+    "One awkward hug from 2014 never expires."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_WORDS = 25
